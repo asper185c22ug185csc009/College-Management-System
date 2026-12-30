@@ -1,0 +1,78 @@
+
+
+1. STUDENT ID       : 101
+   Name             : Arun Kumar
+   Gender           : Male
+   Age              : 20
+   Department       : Computer Science
+   Year             : 1
+   Semester         : 2
+   Email            : arun@gmail.com
+   Phone            : 9876543210
+   City             : Chennai
+   Attendance       : 92%
+   CGPA             : 8.5
+   Status           : Active
+
+2. STUDENT ID       : 102
+   Name             : Priya 
+   Gender           : Female
+   Age              : 21
+   Department       : Information Technology
+   Year             : 2
+   Semester         : 4
+   Email            : priya@gmail.com
+   Phone            : 9876543211
+   City             : Coimbatore
+   Attendance       : 95%
+   CGPA             : 9.1
+   Status           : Active
+
+
+
+3. STUDENT ID       : 103
+   Name             : Rahul 
+   Gender           : Male
+   Age              : 22
+   Department       : Computer Science
+   Year             : 3
+   Semester         : 6
+   Email            : rahul@gmail.com
+   Phone            : 9876543212
+   City             : Madurai
+   Attendance       : 88%
+   CGPA             : 8.2
+   Status           : Active
+
+
+
+4. STUDENT ID       : 104
+   Name             : Divya 
+   Gender           : Female
+   Age              : 20
+   Department       : Commerce
+   Year             : 1
+   Semester         : 2
+   Email            : divya@gmail.com
+   Phone            : 9876543213
+   City             : Chennai
+   Attendance       : 90%
+   CGPA             : 8.8
+   Status           : Active
+
+
+
+5. STUDENT ID       : 105
+   Name             : Sneha Devi
+   Gender           : Female
+   Age              : 21
+   Department       : Mathematics
+   Year             : 2
+   Semester         : 4
+   Email            : sneha@gmail.com
+   Phone            : 9876543214
+   City             : Salem
+   Attendance       : 94%
+   CGPA             : 9.0
+   Status           : Active
+
